@@ -1,0 +1,71 @@
+// import React, { createContext, useState, useContext, useEffect } from 'react';
+
+// const AuthContext = createContext(null);
+
+// export const AuthProvider = ({ children }) => {
+//   const [user, setUser] = useState(null); // Could store user object or token
+
+//   // Example: Load user from localStorage on initial render
+//   useEffect(() => {
+//     const storedUser = localStorage.getItem('user');
+//     if (storedUser) {
+//       setUser(JSON.parse(storedUser));
+//     }
+//   }, []);
+
+//   const login = (userData) => {
+//     setUser(userData);
+//     localStorage.setItem('user', JSON.stringify(userData));
+//     // In a real app, you'd handle API calls for login here
+//   };
+
+//   const logout = () => {
+//     setUser(null);
+//     localStorage.removeItem('user');
+//     // In a real app, you'd handle API calls for logout here
+//   };
+
+//   return (
+//     <AuthContext.Provider value={{ user, login, logout }}>
+//       {children}
+//     </AuthContext.Provider>
+//   );
+// };
+
+// export const useAuth = () => {
+//   return useContext(AuthContext);
+// };
+
+
+import React, { createContext, useState, useContext, useEffect } from 'react';
+
+export const AuthContext = createContext(null);   // ✔ NOW EXPORTED
+
+export const AuthProvider = ({ children }) => {
+  const [user, setUser] = useState(null);
+
+  useEffect(() => {
+    const storedUser = localStorage.getItem('user');
+    if (storedUser) {
+      setUser(JSON.parse(storedUser));
+    }
+  }, []);
+
+  const login = (userData) => {
+    setUser(userData);
+    localStorage.setItem('user', JSON.stringify(userData));
+  };
+
+  const logout = () => {
+    setUser(null);
+    localStorage.removeItem('user');
+  };
+
+  return (
+    <AuthContext.Provider value={{ user, login, logout }}>
+      {children}
+    </AuthContext.Provider>
+  );
+};
+
+export const useAuth = () => useContext(AuthContext);

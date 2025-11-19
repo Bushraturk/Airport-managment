@@ -1,0 +1,12 @@
+[
+  { "id": 1, "flightNumber": "AB101", "airline": "AirBlue", "from": "Karachi", "to": "Islamabad", "departure": "2025-11-20 10:00", "arrival": "2025-11-20 11:20", "status": "On Time", "gate": "A1", "price": 150 },
+  { "id": 2, "flightNumber": "PI200", "airline": "PIA", "from": "Lahore", "to": "Dubai", "departure": "2025-11-21 14:00", "arrival": "2025-11-21 18:30", "status": "Delayed", "gate": "B3", "price": 350 },
+  { "id": 3, "flightNumber": "SE303", "airline": "Serene Air", "from": "Islamabad", "to": "Karachi", "departure": "2025-11-22 09:00", "arrival": "2025-11-22 10:30", "status": "On Time", "gate": "C2", "price": 180 },
+  { "id": 4, "flightNumber": "AB204", "airline": "AirBlue", "from": "Multan", "to": "Lahore", "departure": "2025-11-23 07:15", "arrival": "2025-11-23 08:10", "status": "Boarding", "gate": "A4", "price": 90 },
+  { "id": 5, "flightNumber": "PI505", "airline": "PIA", "from": "Peshawar", "to": "Islamabad", "departure": "2025-11-24 12:45", "arrival": "2025-11-24 13:30", "status": "On Time", "gate": "B1", "price": 75 },
+  { "id": 6, "flightNumber": "SE606", "airline": "Serene Air", "from": "Karachi", "to": "Quetta", "departure": "2025-11-25 16:20", "arrival": "2025-11-25 18:00", "status": "Cancelled", "gate": "C5", "price": 200 },
+  { "id": 7, "flightNumber": "AB707", "airline": "AirBlue", "from": "Sialkot", "to": "Islamabad", "departure": "2025-11-26 06:50", "arrival": "2025-11-26 08:00", "status": "On Time", "gate": "A2", "price": 85 },
+  { "id": 8, "flightNumber": "PI808", "airline": "PIA", "from": "Karachi", "to": "London", "departure": "2025-11-27 22:30", "arrival": "2025-11-28 05:50", "status": "On Time", "gate": "B7", "price": 620 },
+  { "id": 9, "flightNumber": "SE909", "airline": "Serene Air", "from": "Hyderabad", "to": "Karachi", "departure": "2025-11-28 11:00", "arrival": "2025-11-28 12:10", "status": "On Time", "gate": "C3", "price": 120 },
+  { "id": 10, "flightNumber": "AB010", "airline": "AirBlue", "from": "Faisalabad", "to": "Lahore", "departure": "2025-11-29 15:40", "arrival": "2025-11-29 16:30", "status": "On Time", "gate": "A6", "price": 60 }
+]
